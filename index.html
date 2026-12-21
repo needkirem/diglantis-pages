@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#032037">
+  <title>Diglantis</title>
+  <link rel="icon" href="assets/icon.png">
+  <link rel="preload" href="assets/Exo2-variable.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="site.js"></script>
+</head>
+<body>
+  <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></symbol>
+    <symbol id="support" viewBox="0 0 24 24"><path d="M3 14v-3a9 9 0 0 1 18 0v5q0 5-7 5"/><rect x="2" y="11" width="5" height="7" rx="2"/><rect x="17" y="11" width="5" height="7" rx="2"/><path d="M11 21h3"/></symbol>
+    <symbol id="privacy" viewBox="0 0 24 24"><path d="M12 2q4 3 9 3c0 11-2 13-9 17C5 18 3 16 3 5q5 0 9-3Z"/><path d="m8 12 3 3 5-6"/></symbol>
+    <symbol id="terms" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M8 12h8M8 16h6"/></symbol>
+    <symbol id="next" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+  </svg>
+  <div class="scene" aria-hidden="true">
+    <div class="water"></div>
+    <img class="sub" alt="" src="assets/sub.png">
+    <div class="particles"></div>
+  </div>
+  <header>
+    <img class="logo" src="assets/logo.png" alt="Diglantis">
+    <label><svg><use href="#globe"/></svg><b id="lang">EN</b><svg><use href="#next"/></svg>
+      <select aria-label="Language">
+        <option value="en">English</option><option value="ru">Русский</option>
+        <option value="cs">Čeština</option><option value="pt">Português</option><option value="tr">Türkçe</option>
+      </select>
+    </label>
+  </header>
+  <main>
+    <div class="intro">
+      <div class="platforms"><span class="pulse"></span>iOS <i></i> Android</div>
+      <h1><span data-copy="first">Dive deeper.</span><br><em data-copy="second">Find the signal.</em></h1>
+      <p data-copy="story">Drill through rock, collect treasure and keep an eye on your oxygen. A mysterious signal is coming from the bottom of the trench.</p>
+    </div>
+    <nav>
+      <button><svg><use href="#support"/></svg><span data-copy="support">Support</span><svg><use href="#next"/></svg></button>
+      <button><svg><use href="#privacy"/></svg><span data-copy="privacy">Privacy Policy</span><svg><use href="#next"/></svg></button>
+      <button><svg><use href="#terms"/></svg><span data-copy="terms">Terms of Use</span><svg><use href="#next"/></svg></button>
+    </nav>
+  </main>
+  <footer>© Diglantis</footer>
+  <dialog aria-labelledby="heading" aria-describedby="notice">
+    <h2 id="heading"></h2>
+    <p id="notice" data-copy="notice"></p>
+    <form method="dialog"><button data-copy="close">Close</button></form>
+  </dialog>
+</body>
+</html>
