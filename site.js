@@ -1,30 +1,30 @@
 const copy = {
   en: {
-    first: 'Dive deeper.', second: 'Find the signal.',
+    first: 'Drill deeper.', second: 'Find treasure.',
     story: 'Drill through rock, collect treasure and keep an eye on your oxygen. A mysterious signal is coming from the bottom of the trench.',
     support: 'Support', privacy: 'Privacy Policy', terms: 'Terms of Use',
     notice: 'This page is still in the works.', close: 'Close', language: 'Language'
   },
   ru: {
-    first: 'Ныряй глубже.', second: 'Ищи сигнал.',
+    first: 'Бури глубже.', second: 'Находи сокровища.',
     story: 'Бури скалы, собирай сокровища и следи за запасом кислорода. Со дна впадины доносится загадочный сигнал.',
     support: 'Поддержка', privacy: 'Конфиденциальность', terms: 'Условия использования',
     notice: 'Мы ещё готовим эту страницу.', close: 'Закрыть', language: 'Язык'
   },
   cs: {
-    first: 'Ponoř se hlouběji.', second: 'Najdi signál.',
+    first: 'Vrtej hlouběji.', second: 'Objevuj poklady.',
     story: 'Provrtej se skálou, sbírej poklady a hlídej si zásobu kyslíku. Ze dna příkopu se ozývá tajemný signál.',
     support: 'Podpora', privacy: 'Ochrana soukromí', terms: 'Podmínky použití',
     notice: 'Tuto stránku ještě připravujeme.', close: 'Zavřít', language: 'Jazyk'
   },
   pt: {
-    first: 'Mergulha mais fundo.', second: 'Encontra o sinal.',
+    first: 'Perfura mais fundo.', second: 'Encontra tesouros.',
     story: 'Perfura rochas, recolhe tesouros e vigia a tua reserva de oxigénio. Um sinal misterioso vem do fundo da fossa oceânica.',
     support: 'Apoio', privacy: 'Política de privacidade', terms: 'Termos de utilização',
     notice: 'Ainda estamos a preparar esta página.', close: 'Fechar', language: 'Idioma'
   },
   tr: {
-    first: 'Derine dal.', second: 'Sinyali bul.',
+    first: 'Daha derine kaz.', second: 'Hazineler bul.',
     story: 'Kayaları del, hazineleri topla ve oksijen seviyeni takip et. Okyanus çukurunun dibinden gizemli bir sinyal geliyor.',
     support: 'Destek', privacy: 'Gizlilik politikası', terms: 'Kullanım koşulları',
     notice: 'Bu sayfayı hazırlıyoruz.', close: 'Kapat', language: 'Dil'

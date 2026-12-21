@@ -22,8 +22,9 @@ main{flex:1;display:flex;flex-direction:column}
 .platforms i{width:4px;height:4px;border-radius:50%;background:currentColor}
 .pulse{width:10px;height:10px;background:#67ffeb;box-shadow:0 0 0 5px #44ffff25,0 0 16px cyan;border-radius:50%;margin:0 3px 0 5px}
 h1{font-size:min(5.15vw,88px);line-height:1.04;font-weight:800;letter-spacing:-.015em;margin:.32em 0;text-shadow:0 .06em #001d37,0 .09em .2em #00153177}
-:lang(pt) h1{font-size:min(3.76vw,65px)}
-:lang(cs) h1{font-size:min(4.45vw,76px)}
+:lang(ru) h1{font-size:min(4vw,65px)}
+:lang(pt) h1{font-size:min(3.95vw,65px)}
+:is(:lang(cs),:lang(tr)) h1{font-size:min(4.45vw,76px)}
 em{color:#ffcb33;font-style:normal;text-shadow:0 .045em #b3570a,0 .09em #011d34}
 p{margin:0;max-width:39ch;color:#dbf4ff;font-size:clamp(18px,1.52vw,25px);line-height:1.48;font-weight:480;text-wrap:pretty}
 nav{display:grid;grid-template-columns: .82fr 1.1fr 1.18fr;gap:1.6vw}
@@ -55,7 +56,8 @@ dialog button{margin-top:24px;padding:.7em 1.5em}
   .sub{width:min(65vw,390px);right:10%;top:min(50vw,280px)}
   .intro{padding:0;width:100%;margin:max(192px,min(59vw,350px)) 0 28px}
   h1{font-size:min(10.7vw,62px)}
-  :lang(cs) h1{font-size:min(9.2vw,56px)}
+  :is(:lang(cs),:lang(tr)) h1{font-size:min(9.2vw,56px)}
+  :lang(ru) h1{font-size:min(8.35vw,54px)}
   :lang(pt) h1{font-size:min(7.7vw,50px)}
   .platforms{font-size:14px}
   p{font-size:17px;max-width:50ch}
