@@ -130,31 +130,31 @@ if (form) {
 const copy = {
   en: {
     first: 'Drill deeper.', second: 'Find treasure.',
-    story: 'Drill through rock, collect treasure and keep an eye on your oxygen. A mysterious signal is coming from the bottom of the trench.',
+    story: 'Three short pulses. Then silence. Drill through rock, collect treasure and upgrade your sub. At the bottom lies a secret the ocean has kept for thousands of years.',
     support: 'Support', privacy: 'Privacy Policy', terms: 'Terms of Use',
     language: 'Language'
   },
   ru: {
     first: 'Бури глубже.', second: 'Находи сокровища.',
-    story: 'Бури скалы, собирай сокровища и следи за запасом кислорода. Со дна впадины доносится загадочный сигнал.',
+    story: 'Три коротких импульса. Затем тишина. Бури породу, собирай сокровища и улучшай подлодку. На дне океана тебя ждёт тайна, которую тысячи лет скрывала вода.',
     support: 'Поддержка', privacy: 'Конфиденциальность', terms: 'Условия использования',
     language: 'Язык'
   },
   cs: {
     first: 'Vrtej hlouběji.', second: 'Objevuj poklady.',
-    story: 'Provrtej se skálou, sbírej poklady a hlídej si zásobu kyslíku. Ze dna příkopu se ozývá tajemný signál.',
+    story: 'Tři krátké pulzy. Pak ticho. Vrtej do skal, sbírej poklady a vylepšuj ponorku. Na dně čeká tajemství, které oceán skrývá už tisíce let.',
     support: 'Podpora', privacy: 'Ochrana soukromí', terms: 'Podmínky použití',
     language: 'Jazyk'
   },
   pt: {
     first: 'Perfura mais fundo.', second: 'Encontra tesouros.',
-    story: 'Perfura rochas, recolhe tesouros e vigia a tua reserva de oxigénio. Um sinal misterioso vem do fundo da fossa oceânica.',
+    story: 'Três pulsos breves. Depois, silêncio. Perfura a rocha, recolhe tesouros e melhora o teu submarino. No fundo espera-te um segredo que o oceano guarda há milhares de anos.',
     support: 'Apoio', privacy: 'Política de privacidade', terms: 'Termos de utilização',
     language: 'Idioma'
   },
   tr: {
     first: 'Daha derine kaz.', second: 'Hazineler bul.',
-    story: 'Kayaları del, hazineleri topla ve oksijen seviyeni takip et. Okyanus çukurunun dibinden gizemli bir sinyal geliyor.',
+    story: 'Üç kısa sinyal. Sonra sessizlik. Kayaları del, hazineleri topla ve denizaltını geliştir. Okyanusun binlerce yıldır sakladığı sır dipte seni bekliyor.',
     support: 'Destek', privacy: 'Gizlilik politikası', terms: 'Kullanım koşulları',
     language: 'Dil'
   }
